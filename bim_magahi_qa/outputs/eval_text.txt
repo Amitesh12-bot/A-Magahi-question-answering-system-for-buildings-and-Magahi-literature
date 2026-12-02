@@ -1,0 +1,3 @@
+known-item (n=299):  hit@1 81.3%   hit@5 97.7%
+out-of-domain rejected: 7/8
+  answered (score 0.26): पेट्रोल के दाम केतना हइ?

@@ -1,0 +1,5 @@
+numpy
+scipy
+scikit-learn
+# optional, for real .ifc files:
+# ifcopenshell

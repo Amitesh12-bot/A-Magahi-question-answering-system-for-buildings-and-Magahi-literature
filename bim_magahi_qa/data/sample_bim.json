@@ -1,0 +1,716 @@
+{
+ "project": "नमूना मकान (Sample Residence)",
+ "storeys": [
+  {
+   "id": "ST0",
+   "name": "भूतल",
+   "level": 0,
+   "elevation": 0.0,
+   "height": 3.0
+  },
+  {
+   "id": "ST1",
+   "name": "पहिला माला",
+   "level": 1,
+   "elevation": 3.0,
+   "height": 3.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "E001",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 1",
+   "storey": 0,
+   "props": {
+    "Length": 10.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E002",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 2",
+   "storey": 0,
+   "props": {
+    "Length": 7.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E003",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 3",
+   "storey": 0,
+   "props": {
+    "Length": 10.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E004",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 4",
+   "storey": 0,
+   "props": {
+    "Length": 7.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E005",
+   "ifc_class": "IfcSlab",
+   "name": "फर्श",
+   "storey": 0,
+   "props": {
+    "Area": 70.0,
+    "Thickness": 0.15
+   },
+   "material": "कंक्रीट",
+   "predefined_type": "FLOOR"
+  },
+  {
+   "id": "E006",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 1",
+   "storey": 1,
+   "props": {
+    "Length": 10.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E007",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 2",
+   "storey": 1,
+   "props": {
+    "Length": 7.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E008",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 3",
+   "storey": 1,
+   "props": {
+    "Length": 10.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E009",
+   "ifc_class": "IfcWall",
+   "name": "बाहरी देवाल 4",
+   "storey": 1,
+   "props": {
+    "Length": 7.0,
+    "Height": 3.0,
+    "Thickness": 0.23
+   },
+   "material": "ईंटा",
+   "predefined_type": "EXTERNAL"
+  },
+  {
+   "id": "E010",
+   "ifc_class": "IfcSlab",
+   "name": "फर्श",
+   "storey": 1,
+   "props": {
+    "Area": 70.0,
+    "Thickness": 0.15
+   },
+   "material": "कंक्रीट",
+   "predefined_type": "FLOOR"
+  },
+  {
+   "id": "E011",
+   "ifc_class": "IfcSlab",
+   "name": "छत",
+   "storey": 1,
+   "props": {
+    "Area": 70.0,
+    "Thickness": 0.15
+   },
+   "material": "कंक्रीट",
+   "predefined_type": "ROOF"
+  },
+  {
+   "id": "E012",
+   "ifc_class": "IfcStair",
+   "name": "सीढ़ी",
+   "storey": 0,
+   "props": {
+    "Height": 3.0,
+    "Width": 1.0
+   },
+   "material": "कंक्रीट"
+  },
+  {
+   "id": "E013",
+   "ifc_class": "IfcSpace",
+   "name": "बैठक",
+   "storey": 0,
+   "props": {
+    "Length": 5.0,
+    "Width": 4.0,
+    "Height": 3.0,
+    "Area": 20.0
+   },
+   "material": null,
+   "kind": "बैठक"
+  },
+  {
+   "id": "E014",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - बैठक",
+   "storey": 0,
+   "props": {
+    "Length": 5.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "बैठक"
+  },
+  {
+   "id": "E015",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - बैठक",
+   "storey": 0,
+   "props": {
+    "Width": 0.9,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "बैठक"
+  },
+  {
+   "id": "E016",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - बैठक",
+   "storey": 0,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "बैठक"
+  },
+  {
+   "id": "E017",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 2 - बैठक",
+   "storey": 0,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "बैठक"
+  },
+  {
+   "id": "E018",
+   "ifc_class": "IfcSpace",
+   "name": "रसोईघर",
+   "storey": 0,
+   "props": {
+    "Length": 3.0,
+    "Width": 3.0,
+    "Height": 3.0,
+    "Area": 9.0
+   },
+   "material": null,
+   "kind": "रसोईघर"
+  },
+  {
+   "id": "E019",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - रसोईघर",
+   "storey": 0,
+   "props": {
+    "Length": 3.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "रसोईघर"
+  },
+  {
+   "id": "E020",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - रसोईघर",
+   "storey": 0,
+   "props": {
+    "Width": 0.9,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "रसोईघर"
+  },
+  {
+   "id": "E021",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - रसोईघर",
+   "storey": 0,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "रसोईघर"
+  },
+  {
+   "id": "E022",
+   "ifc_class": "IfcSpace",
+   "name": "सुतेवला कमरा १",
+   "storey": 0,
+   "props": {
+    "Length": 4.0,
+    "Width": 3.5,
+    "Height": 3.0,
+    "Area": 14.0
+   },
+   "material": null,
+   "kind": "सुतेवला कमरा"
+  },
+  {
+   "id": "E023",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - सुतेवला कमरा १",
+   "storey": 0,
+   "props": {
+    "Length": 4.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "सुतेवला कमरा १"
+  },
+  {
+   "id": "E024",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - सुतेवला कमरा १",
+   "storey": 0,
+   "props": {
+    "Width": 0.9,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "सुतेवला कमरा १"
+  },
+  {
+   "id": "E025",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - सुतेवला कमरा १",
+   "storey": 0,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "सुतेवला कमरा १"
+  },
+  {
+   "id": "E026",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 2 - सुतेवला कमरा १",
+   "storey": 0,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "सुतेवला कमरा १"
+  },
+  {
+   "id": "E027",
+   "ifc_class": "IfcSpace",
+   "name": "स्नानघर १",
+   "storey": 0,
+   "props": {
+    "Length": 2.0,
+    "Width": 2.0,
+    "Height": 3.0,
+    "Area": 4.0
+   },
+   "material": null,
+   "kind": "स्नानघर"
+  },
+  {
+   "id": "E028",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - स्नानघर १",
+   "storey": 0,
+   "props": {
+    "Length": 2.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "स्नानघर १"
+  },
+  {
+   "id": "E029",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - स्नानघर १",
+   "storey": 0,
+   "props": {
+    "Width": 0.75,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "स्नानघर १"
+  },
+  {
+   "id": "E030",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - स्नानघर १",
+   "storey": 0,
+   "props": {
+    "Width": 0.6,
+    "Height": 0.6
+   },
+   "material": "काँच",
+   "in_space": "स्नानघर १"
+  },
+  {
+   "id": "E031",
+   "ifc_class": "IfcSpace",
+   "name": "बरामदा",
+   "storey": 0,
+   "props": {
+    "Length": 5.0,
+    "Width": 2.0,
+    "Height": 3.0,
+    "Area": 10.0
+   },
+   "material": null,
+   "kind": "बरामदा"
+  },
+  {
+   "id": "E032",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - बरामदा",
+   "storey": 0,
+   "props": {
+    "Length": 5.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "बरामदा"
+  },
+  {
+   "id": "E033",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - बरामदा",
+   "storey": 0,
+   "props": {
+    "Width": 1.2,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "बरामदा"
+  },
+  {
+   "id": "E034",
+   "ifc_class": "IfcSpace",
+   "name": "सुतेवला कमरा २",
+   "storey": 1,
+   "props": {
+    "Length": 4.5,
+    "Width": 4.0,
+    "Height": 3.0,
+    "Area": 18.0
+   },
+   "material": null,
+   "kind": "सुतेवला कमरा"
+  },
+  {
+   "id": "E035",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - सुतेवला कमरा २",
+   "storey": 1,
+   "props": {
+    "Length": 4.5,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "सुतेवला कमरा २"
+  },
+  {
+   "id": "E036",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - सुतेवला कमरा २",
+   "storey": 1,
+   "props": {
+    "Width": 0.9,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "सुतेवला कमरा २"
+  },
+  {
+   "id": "E037",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - सुतेवला कमरा २",
+   "storey": 1,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "सुतेवला कमरा २"
+  },
+  {
+   "id": "E038",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 2 - सुतेवला कमरा २",
+   "storey": 1,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "सुतेवला कमरा २"
+  },
+  {
+   "id": "E039",
+   "ifc_class": "IfcSpace",
+   "name": "सुतेवला कमरा ३",
+   "storey": 1,
+   "props": {
+    "Length": 4.0,
+    "Width": 3.5,
+    "Height": 3.0,
+    "Area": 14.0
+   },
+   "material": null,
+   "kind": "सुतेवला कमरा"
+  },
+  {
+   "id": "E040",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - सुतेवला कमरा ३",
+   "storey": 1,
+   "props": {
+    "Length": 4.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "सुतेवला कमरा ३"
+  },
+  {
+   "id": "E041",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - सुतेवला कमरा ३",
+   "storey": 1,
+   "props": {
+    "Width": 0.9,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "सुतेवला कमरा ३"
+  },
+  {
+   "id": "E042",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - सुतेवला कमरा ३",
+   "storey": 1,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "सुतेवला कमरा ३"
+  },
+  {
+   "id": "E043",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 2 - सुतेवला कमरा ३",
+   "storey": 1,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "सुतेवला कमरा ३"
+  },
+  {
+   "id": "E044",
+   "ifc_class": "IfcSpace",
+   "name": "स्नानघर २",
+   "storey": 1,
+   "props": {
+    "Length": 2.0,
+    "Width": 2.2,
+    "Height": 3.0,
+    "Area": 4.4
+   },
+   "material": null,
+   "kind": "स्नानघर"
+  },
+  {
+   "id": "E045",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - स्नानघर २",
+   "storey": 1,
+   "props": {
+    "Length": 2.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "स्नानघर २"
+  },
+  {
+   "id": "E046",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - स्नानघर २",
+   "storey": 1,
+   "props": {
+    "Width": 0.75,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "स्नानघर २"
+  },
+  {
+   "id": "E047",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - स्नानघर २",
+   "storey": 1,
+   "props": {
+    "Width": 0.6,
+    "Height": 0.6
+   },
+   "material": "काँच",
+   "in_space": "स्नानघर २"
+  },
+  {
+   "id": "E048",
+   "ifc_class": "IfcSpace",
+   "name": "पूजाघर",
+   "storey": 1,
+   "props": {
+    "Length": 2.0,
+    "Width": 2.0,
+    "Height": 3.0,
+    "Area": 4.0
+   },
+   "material": null,
+   "kind": "पूजाघर"
+  },
+  {
+   "id": "E049",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - पूजाघर",
+   "storey": 1,
+   "props": {
+    "Length": 2.0,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "पूजाघर"
+  },
+  {
+   "id": "E050",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - पूजाघर",
+   "storey": 1,
+   "props": {
+    "Width": 0.9,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "पूजाघर"
+  },
+  {
+   "id": "E051",
+   "ifc_class": "IfcSpace",
+   "name": "भंडारघर",
+   "storey": 1,
+   "props": {
+    "Length": 2.5,
+    "Width": 2.0,
+    "Height": 3.0,
+    "Area": 5.0
+   },
+   "material": null,
+   "kind": "भंडारघर"
+  },
+  {
+   "id": "E052",
+   "ifc_class": "IfcWall",
+   "name": "भीतरी देवाल - भंडारघर",
+   "storey": 1,
+   "props": {
+    "Length": 2.5,
+    "Height": 3.0,
+    "Thickness": 0.115
+   },
+   "material": "ईंटा",
+   "predefined_type": "INTERNAL",
+   "in_space": "भंडारघर"
+  },
+  {
+   "id": "E053",
+   "ifc_class": "IfcDoor",
+   "name": "दरवाजा - भंडारघर",
+   "storey": 1,
+   "props": {
+    "Width": 0.9,
+    "Height": 2.1
+   },
+   "material": "लकड़ी",
+   "in_space": "भंडारघर"
+  },
+  {
+   "id": "E054",
+   "ifc_class": "IfcWindow",
+   "name": "खिड़की 1 - भंडारघर",
+   "storey": 1,
+   "props": {
+    "Width": 1.2,
+    "Height": 1.2
+   },
+   "material": "काँच",
+   "in_space": "भंडारघर"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+routing (question type recognised): 999/1000 = 99.9%   [9s]
+
+MEANING   n= 86  open-book exact: 100.0%
+REVERSE   n= 86  open-book exact: 100.0%
+FAQ       n= 22  open-book exact: 100.0%
+BLANK     n=269  open-book exact:  99.6%   | dup-sentences 122 | closed-book (n=267): top-1 16.9%  top-5 30.3%
+NEXT      n=269  open-book exact:  95.9%
+COMPLETE  n=268  open-book exact:  98.1%   | dup-sentences 125 | closed-book (n=268): next-word 9.3%  token-F1 0.055  exact 1.1%
+
+overall open-book exact: 983/1000 = 98.3%

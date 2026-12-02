@@ -1,0 +1,3 @@
+BIM questions routed to the building model: 52/52
+1000-QA questions routed to: {'lit': 1000}
+out-of-domain -> ['none', 'none', 'none']
